@@ -7,7 +7,8 @@ export default defineNuxtConfig({
 			pageTransition: { name: 'page', mode: 'out-in' },
 	},
 
-	modules: ['@nuxt/eslint'],
+	modules: ['@nuxt/eslint', '@nuxtjs/tailwindcss'],
+
 	nitro: {
 		database: {
 			default: {
